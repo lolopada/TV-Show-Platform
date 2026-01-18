@@ -1,0 +1,77 @@
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #121212;
+        color: #e0e0e0;
+    }
+    
+    .carte {
+        background-color: #1e1e1e;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    }
+    
+    section.liste article {
+        background-color: #1e1e1e;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .saison-info h4, .critique-entete h4 {
+        color: #e0e0e0;
+    }
+    
+    .carte-saison, .carte-critique {
+        background-color: #2a2a2a;
+    }
+    
+    .saison-info p, .critique-contenu {
+        color: #b0b0b0;
+    }
+    
+    .pas-affiche {
+        background-color: #2a2a2a;
+        color: #999;
+    }
+    
+    
+    .groupe-formulaire input[type="text"],
+    .groupe-formulaire textarea,
+    .select-saison {
+        background-color: #2a2a2a;
+        border-color: #444;
+        color: #e0e0e0;
+    }
+    
+    .popup-contenu {
+        background-color: #1e1e1e;
+        border-top: 5px solid #3498db;
+    }
+
+    .etoile-arriere {
+        color: #a72727;
+    }
+    
+    .popup-contenu p {
+        color: #e0e0e0;
+    }
+    
+    
+    
+    
+    .serie-synopsis h3, .liste-saisons h3, .liste-episodes h3, .liste-critiques h3 {
+        color: #e0e0e0;
+        border-bottom: 2px solid #333;
+    }
+    
+    .titre-serie {
+        color: #e0e0e0;
+    }
+
+    .dark-table {
+        background-color: #2a2a2a;
+        border-color: #444;
+        color: #e0e0e0;
+    }
+
+    .groupe-formulaire label {
+        color: #e0e3e7;
+    }
+}

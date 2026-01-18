@@ -1,0 +1,125 @@
+section.liste {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	grid-auto-rows: minmax(100px, auto);
+	gap: calc(2em + 2vh) calc(1.5em + 1vmin);
+}
+
+section.liste article {
+	text-align: center;
+	background-color: white;
+	border-radius: 12px;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+	overflow: hidden;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	padding-bottom: 15px;
+	cursor: pointer;
+	
+}
+
+section.liste article:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 15px 35px rgba(52, 152, 219, 0.25);
+}
+
+section.liste article header {
+    padding: 15px 10px;
+    background-color: #3498db;
+    border-radius: 8px 8px 0 0;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+section.liste article header h3 {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.3;
+    text-align: center;
+    font-weight: 600;
+    color: white;
+    overflow: hidden;
+    display: -webkit-box;
+    white-space: normal;
+    max-height: 2.6em;
+}
+
+section.liste article header a {
+	color: white;
+	font-weight: bold;
+	font-size: 1.1em;
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+
+section.liste article header a:hover {
+	color: #f0f0f0;
+	text-decoration: underline;
+}
+
+section.liste img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 2/3;
+	object-fit: cover;
+	margin: 0 auto;
+}
+
+section.liste article footer {
+	padding: 10px 0;
+	color: #555;
+	font-weight: 500;
+	margin-top: auto;
+}
+
+.texte-court {
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	padding: 0 10px;
+}
+
+section.liste .affichage-note {
+	margin-top: 35px;
+}
+
+section.liste .conteneur-etoiles {
+	font-size: 1rem;
+	margin-bottom: 5px;
+}
+
+section.liste .note-texte {
+	color: #f39c12;
+	font-weight: bold;
+	font-size: 1rem;
+}
+
+section.liste article footer::before {
+	content: "\f26c";
+	font-family: "Font Awesome 6 Free";
+	font-weight: 900;
+	margin-right: 5px;
+	color: #3498db;
+}
+
+@media (max-width: 768px) {
+	section.liste {
+		grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+	}
+	
+	section.liste article header a {
+		font-size: 0.95em;
+	}
+}
+
+@media (max-width: 480px) {
+	section.liste {
+		grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+		gap: 15px;
+	}
+}
